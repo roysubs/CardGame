@@ -1,11 +1,11 @@
 {
-  "version": "0.1.132",
-  "lastBuildTime": "2026-12-19T21:20:08Z",
+  "version": "0.1.161",
+  "lastBuildTime": "2026-12-20T14:16:29Z",
   "assetsVersion": 2,
-  "jarUrl": "https://github.com/roysubs/CardGame/releases/download/v0.1.132/cardgame.jar",
-  "jarSha256": "27858ee12aba2dade5b0ba09da93e5cbca40cf6c2567c184cf7dd4c5dacfe45d",
-  "jarSig": "13b821d06f3d47b139e79fe549b01f16e086c52c3a247f68ab3e149a510bab3b87fa93649a9fc12ab5dc7722f093044361214d1c1924998f1a04a3e7ff79cf06",
+  "jarUrl": "https://github.com/roysubs/CardGame/releases/download/v0.1.161/cardgame.jar",
+  "jarSha256": "21c41f80a0a22e233fa2cf54ba51215cf4bbb48912c54167b97021c1fdf05311",
+  "jarSig": "6554deddab06111d7449be0f8f2a7914975da2a0b897d09a115529918ff35847a873f49b042fed430e99fefb165339d07d0b758dc3dee8eb12dec3d1e51b2a02",
   "signKey": "302a300506032b657003210028f1c3faf2d154bcfe005002cfdbf61d1ea0d274d8675558a4c22d79c1ed3b02",
-  "fullVersion": "0.1.112",
-  "fullJarSig": "12741c7d1888b89c2603dfd6e16670d574482f2c58a077684c93001284ac2d577ba2fd6a790c8cc83c8f86201fc11b7fdabf38651615eef954c6a0702bef5f0c"
+  "fullVersion": "0.1.161",
+  "fullJarSig": "6554deddab06111d7449be0f8f2a7914975da2a0b897d09a115529918ff35847a873f49b042fed430e99fefb165339d07d0b758dc3dee8eb12dec3d1e51b2a02"
 }
